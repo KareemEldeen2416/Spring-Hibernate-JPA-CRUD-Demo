@@ -44,38 +44,42 @@ public class SpringHibernateJpaCrudDemoApplication {
 
 
 			//Retrieve an employee by its ID
-			findEmployeeById(employeeDAO,11);
+//			findEmployeeById(employeeDAO,11);
 
 			System.out.println("***----------------------------------***");
 
 			//Retrieving all employess
-			findAllEmployees(employeeDAO);
+//			findAllEmployees(employeeDAO);
 
 
 			System.out.println("***----------------------------------***");
 
 
 			//Retrieving all employees by last name
-			findEmployeesByLastName(employeeDAO,"Salah");
+//			findEmployeesByLastName(employeeDAO,"Salah");
 
 			System.out.println("***----------------------------------***");
 
 
 			//Update an employee
-			Employee employee = employeeDAO.findById(2);
-			employee.setEmail("KareemEldeen@email");
-			employee.setFirstName("Kareemeldeen");
-			employee.setLastName("Ahmed");
-
-			updateEmployee(employeeDAO,employee);
+//			Employee employee = employeeDAO.findById(2);
+//			employee.setEmail("KareemEldeen@email");
+//			employee.setFirstName("Kareemeldeen");
+//			employee.setLastName("Ahmed");
+//
+//			updateEmployee(employeeDAO,employee);
 
 			System.out.println("***----------------------------------***");
 
 
 
 			//Delete an employee
-			deleteEmployee(employeeDAO,1);
+//			deleteEmployee(employeeDAO,1);
 
+
+
+			//Delete all employees
+			deleteAllEmployees(employeeDAO);
 
 
 		};
