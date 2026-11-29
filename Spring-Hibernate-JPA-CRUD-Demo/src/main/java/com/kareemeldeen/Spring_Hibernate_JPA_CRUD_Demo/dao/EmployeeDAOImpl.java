@@ -55,7 +55,8 @@ public class EmployeeDAOImpl implements EmployeeDAO{
 
     @Override
     @Transactional
-    public void delete(Employee employee) {
+    public void delete(int id) {
+        Employee  employee = entityManager.find(Employee.class,id);
         entityManager.remove(employee);
     }
 

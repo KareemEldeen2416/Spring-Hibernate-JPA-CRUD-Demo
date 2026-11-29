@@ -10,6 +10,6 @@ public interface EmployeeDAO {
     public List<Employee> findAll();
     public List<Employee> findByLastName(String lastName);
     public void update(Employee employee);
-    public void delete(Employee employee);
+    public void delete(int id);
     public int deleteAll();
 }
